@@ -1,2 +1,0 @@
-# ilk_projem
-DENEME
